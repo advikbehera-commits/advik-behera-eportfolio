@@ -1,276 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Advik Behera | ECE 1100 ePortfolio</title>
-  <style>
-    :root {
-      --bg: #f6f8fb;
-      --surface: #ffffff;
-      --text: #111827;
-      --muted: #4b5563;
-      --accent: #1d4ed8;
-      --border: #e5e7eb;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(255, 255, 255, 0.95);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(8px);
-    }
-
-    .nav-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0.9rem 1.25rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-    }
-
-    main {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 2rem 1.25rem 4rem;
-    }
-
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      margin-bottom: 2rem;
-    }
-
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: 2rem;
-      line-height: 1.2;
-    }
-
-    h2 {
-      margin: 0 0 0.75rem;
-      font-size: 1.45rem;
-      line-height: 1.3;
-    }
-
-    h3 {
-      margin: 1rem 0 0.35rem;
-      font-size: 1.1rem;
-    }
-
-    p {
-      margin: 0 0 1rem;
-      color: var(--muted);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-      align-items: center;
-    }
-
-    .btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1rem;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 0.6rem 1rem;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.92rem;
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-secondary {
-      background: #eef2ff;
-      color: var(--accent);
-    }
-
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
-      margin-top: 1rem;
-    }
-
-    .card {
-      min-width: 0;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      background: #fafafa;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card-body {
-      padding: 1rem;
-    }
-
-    .card-body h3 {
-      margin-top: 0;
-    }
-
-    .card-body p {
-      margin-bottom: 0;
-      font-size: 0.93rem;
-    }
-
-    figure {
-      margin: 0;
-      min-width: 0;
-    }
-
-    .media-img {
-      display: block;
-      width: 100%;
-      height: 240px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 8px;
-    }
-
-    .card .media-img {
-      border-radius: 0;
-    }
-
-    figcaption {
-      padding: 0.7rem 1rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .resume-frame {
-      width: 100%;
-      height: 520px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      margin-top: 1rem;
-      background: #fafafa;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-      padding-bottom: 2rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advik Behera | Electrical Engineering ePortfolio | Georgia Tech</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Automatic HEIC Image Decoder for Chrome/Firefox/Edge Support -->
+    <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gtnavy: '#003057',
+                        gtnavyalt: '#081f38',
+                        gtgold: '#B3A369',
+                        gtgoldlight: '#d4c692',
+                        gtgoldhover: '#9c8c54',
+                        darkslate: '#0f172a'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .photo-slot {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.25s ease;
+        }
+        .fade-in {
+            animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .grid-bg {
+            background-image: radial-gradient(rgba(179, 163, 105, 0.2) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
 </head>
-<body>
-  <header>
-    <div class="nav-inner">
-      <a class="brand" href="#home">Advik Behera</a>
-      <nav aria-label="Primary">
-        <a href="#home">Home</a>
-        <a href="#about">About Me</a>
-        <a href="#research">Photonics Research</a>
-        <a href="#discovery">Discovery Project</a>
-        <a href="#projects">Technical Projects</a>
-        <a href="#goals">Career Goals</a>
-        <a href="#resume-contact">Resume &amp; Contact</a>
-      </nav>
-    </div>
-  </header>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-gtgold selection:text-gtnavy">
 
-  <main>
-    <section id="home">
-      <div class="hero-grid">
-        <div>
-          <h1>Advik Behera</h1>
-          <p>
-            Electrical and Computer Engineering undergraduate at the Georgia Institute of Technology
-            (Atlanta, GA), working across hardware prototyping, embedded UI development, PCB layout,
-            and optical systems.
-          </p>
-          <div class="btn-row">
-            <a class="btn" href="#discovery">Discovery Project</a>
-            <a class="btn btn-secondary" href="resume.pdf" download>Download Resume (PDF)</a>
-          </div>
+    <!-- Top Status Bar -->
+    <div class="bg-gtnavyalt text-white text-xs py-2 px-4 border-b border-gtgold/30 print:hidden">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span class="font-mono text-[11px] text-slate-300">ADVIK BEHERA • ELECTRICAL ENGINEERING PORTFOLIO • GEORGIA TECH</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="mailto:abehera35@gatech.edu" class="text-[11px] text-gtgoldlight hover:text-white font-mono transition">
+                    <i class="fas fa-envelope mr-1"></i>abehera35@gatech.edu
+                </a>
+                <span class="text-[11px] text-slate-400 font-mono hidden sm:inline">Atlanta, GA</span>
+            </div>
         </div>
-        <figure>
-          <img src="IMG_4953.jpeg" alt="Advik Behera engineering portfolio portrait" class="media-img" />
-        </figure>
-      </div>
-    </section>
+    </div>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I am an ECE student at Georgia Tech building hands-on engineering experience in Atlanta
-        while maintaining ties to Ohio. Outside coursework and lab work, I play outside hitter for
-        Georgia Tech Club Volleyball, train in the weight room, skateboard, practice cardistry and
-        origami, and produce electronic and algorithmic music.
-      </p>
-      <figure>
-        <img src="IMG_2890.jpeg" alt="Advik Behera outside engineering and athletics" class="media-img" />
-      </figure>
-    </section>
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Identity -->
+            <button onclick="switchTab('home')" class="flex items-center gap-3.5 text-left group focus:outline-none">
+                <div class="w-11 h-11 rounded-xl bg-gtnavy flex items-center justify-center text-gtgold font-extrabold text-lg shadow-md border border-gtgold/40 group-hover:scale-105 transition">
+                    AB
+                </div>
+                <div>
+                    <span class="block font-extrabold text-lg text-gtnavy tracking-tight leading-none">Advik Behera</span>
+                    <span class="block text-xs text-slate-500 font-medium mt-1 font-mono">B.S. Electrical Engineering '30</span>
+                </div>
+            </button>
 
-    <section id="research">
-      <h2>Photonics Research</h2>
-      <p>
-        Worked as a Photonics Research Associate at The Ohio State University in Prof. Betty Lise
-        Anderson's PAA Photonics Lab, applying system matrices and polarization control to optical
-        true-time-delay phased-array research, resolving output block and illumination issues,
-        constructing a level-shifter, and collaborating with Battelle researchers.
-      </p>
-      <figure>
-        <img src="IMG_3450.jpeg" alt="Optical and photonics experimental setup" class="media-img" />
-      </figure
+            <!-- Desktop Navigation Pills -->
+            <nav class="hidden lg:flex items-center gap-1 bg-slate-100 p-1.5 rounded-xl border border-slate-200/80">
+                <button onclick="switchTab('home')" id="nav-home" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-bold text-gtnavy bg-white shadow-sm transition">Home</button>
+                <button onclick="switchTab('about')" id="nav-about" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">About Me</button>
+                <button onclick="switchTab('research')" id="nav-research" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Photonics Research</button>
+                <button onclick="switchTab('projects')" id="nav-projects" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Technical Projects</button>
+                <button onclick="switchTab('career')" id="nav-career" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Career Goals</button>
+                <button onclick="switchTab('resume')" id="nav-resume" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Resume &amp; Contact</button>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2.5">
+                <button onclick="switchTab('resume')" class="hidden sm:inline-flex items-center gap-2 bg-gtnavy hover:bg-gtnavyalt text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow transition">
+                    <i class="fas fa-file-pdf text-gtgold"></i> View Resume
+                </button>
+                <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 border border-slate-200 focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fas fa-bars text-lg" id="mobile-menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-1.5 shadow-xl">
+            <button onclick="switchTab('home'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-gtnavy bg-slate-100">Home / Welcome</button>
+            <button onclick="switchTab('about'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">About Me &amp; Leadership</button>
+            <button onclick="switchTab('research'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Photonics Research (OSU)</button>
+            <button onclick="switchTab('projects'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Technical Projects &amp; Discovery</button>
+            <button onclick="switchTab('career'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Career Goals &amp; Roadmap</button>
+            <button onclick="switchTab('resume'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Resume &amp; Contact</button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow">
+
+        <!-- =====================================================================
+             SECTION 1: HOME / WELCOME STATEMENT
+             ===================================================================== -->
+        <section id="page-home" class="page-section fade-in">
+            <!-- Hero Banner -->
+            <div class="relative bg-gradient-to-br from-gtnavyalt via-gtnavy to-slate-900 text-white py-16 lg:py-24 overflow-hidden border-b-4 border-gtgold">
+                <div class="absolute inset-0 grid-bg opacity-40"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        
+                        <!-- Welcome Text & Elevator Pitch -->
+                        <div class="lg:col-span-7 space-y-6">
+                            <div class="inline-flex items-center gap-2 bg-gtgold/20 border border-gtgold/40 text-gtgoldlight px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold">
+                                <i class="fas fa-wave-square"></i> PHOTONICS • EMBEDDED SYSTEMS • PCB DESIGN • RF
+                            </div>
+                            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                                Exploring the Intersection of <span class="text-gtgold">Electronics, Photonics</span>, and Physical Hardware.
+                            </h1>
+                            
+                            <!-- Required 3-4 Sentence Welcome Statement -->
+                            <div class="bg-white/5 border-l-4 border-gtgold p-5 rounded-r-xl backdrop-blur-sm space-y-2">
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-gtgold font-bold block">Welcome Statement</span>
+                                <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
+                                    Welcome to my engineering ePortfolio! I am Advik Behera, an undergraduate Electrical Engineering student at the Georgia Institute of Technology driven by a curiosity for how physical principles—from optical waves to electronic signals—can be harnessed to build real-world hardware systems. Having conducted experimental photonics research on optical true-time-delay systems at The Ohio State University and currently developing vehicle dashboard software and Altium PCB layouts with Georgia Tech’s HYTech Racing Formula SAE Electric team, I thrive on hands-on prototyping and troubleshooting. This portfolio documents my technical projects, research contributions, academic roadmap, and evolving career goals in optical and electronic engineering.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-3.5 pt-2">
+                                <button onclick="switchTab('projects')" class="bg-gtgold hover:bg-gtgoldhover text-gtnavy font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2 text-sm">
+                                    <i class="fas fa-microchip"></i> View Technical Projects
+                                </button>
+                                <button onclick="switchTab('research')" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-6 py-3.5 rounded-xl backdrop-blur transition flex items-center gap-2 text-sm">
+                                    <i class="fas fa-wave-square text-gtgold"></i> Photonics Research
+                                </button>
+                                <button onclick="switchTab('about')" class="bg-transparent hover:bg-white/10 border border-slate-500 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center gap-2 text-sm">
+                                    About Me <i class="fas fa-arrow-right text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- PHOTO SLOT 1: HERO HEADSHOT / LAB PORTRAIT -->
+                        <div class="lg:col-span-5">
+                            <div class="bg-slate-900/90 border-2 border-gtgold/50 rounded-2xl p-4 shadow-2xl">
+                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-800 aspect

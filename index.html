@@ -90,7 +90,7 @@
                 <button onclick="switchTab('research')" id="nav-research" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Photonics Research</button>
                 <button onclick="switchTab('projects')" id="nav-projects" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Technical Projects</button>
                 <button onclick="switchTab('career')" id="nav-career" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Career Goals</button>
-                <button onclick="switchTab('resume')" id="nav-resume" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Resume &amp; Contact</button>
+                <button onclick="switchTab('resume')" id="nav-resume" class="nav-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-gtnavy transition">Resume & Contact</button>
             </nav>
 
             <!-- Action Buttons -->
@@ -107,11 +107,11 @@
         <!-- Mobile Navigation Drawer -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-1.5 shadow-xl">
             <button onclick="switchTab('home'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-gtnavy bg-slate-100">Home / Welcome</button>
-            <button onclick="switchTab('about'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">About Me &amp; Leadership</button>
+            <button onclick="switchTab('about'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">About Me & Leadership</button>
             <button onclick="switchTab('research'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Photonics Research (OSU)</button>
-            <button onclick="switchTab('projects'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Technical Projects &amp; Discovery</button>
-            <button onclick="switchTab('career'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Career Goals &amp; Roadmap</button>
-            <button onclick="switchTab('resume'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Resume &amp; Contact</button>
+            <button onclick="switchTab('projects'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Technical Projects & Discovery</button>
+            <button onclick="switchTab('career'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Career Goals & Roadmap</button>
+            <button onclick="switchTab('resume'); toggleMobileMenu();" class="w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Resume & Contact</button>
         </div>
     </header>
 
@@ -161,4 +161,854 @@
                         <!-- PHOTO SLOT 1: HERO HEADSHOT / LAB PORTRAIT -->
                         <div class="lg:col-span-5">
                             <div class="bg-slate-900/90 border-2 border-gtgold/50 rounded-2xl p-4 shadow-2xl">
-                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-800 aspect
+                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-800 aspect-[4/3] flex flex-col items-center justify-center border border-slate-700">
+                                    <img id="preview-slot-1" src="IMG_4953.jpeg" data-heic-src="IMG_4953.heic"
+                                         onload="this.style.display='block'; document.getElementById('fallback-slot-1').style.display='none';"
+                                         onerror="tryFallbackImage(this, ['IMG_4953.jpg', 'IMG_4953.JPEG', 'IMG_4953.JPG', 'IMG_4953.heic', 'IMG_4953.HEIC', 'BuzzPic.jpeg', 'Buzzpic.jpg'], 'fallback-slot-1')"
+                                         class="w-full h-full object-cover object-top bg-white" alt="Advik Behera Portrait">
+                                    
+                                    <!-- Default Technical Graphic Fallback -->
+                                    <div id="fallback-slot-1" class="hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-gtnavy to-slate-900">
+                                        <svg class="w-20 h-20 text-gtgold mb-3 opacity-90" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5">
+                                            <circle cx="50" cy="36" r="18" stroke-dasharray="4 2"/>
+                                            <path d="M22 86 C22 64, 78 64, 78 86" stroke-linecap="round"/>
+                                            <circle cx="50" cy="36" r="12" fill="rgba(179,163,105,0.2)"/>
+                                            <path d="M10 20 L30 20 L35 12 L40 28 L45 20 L90 20" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+                                        </svg>
+                                        <span class="text-white font-bold text-base">Advik Behera</span>
+                                        <span class="text-gtgold text-xs font-mono mt-0.5">B.S. Electrical Engineering • Georgia Tech</span>
+                                    </div>
+                                </div>
+
+                                <div class="mt-3 flex items-center justify-between text-xs px-1">
+                                    <span class="text-slate-300 font-mono"><i class="fas fa-map-marker-alt text-gtgold mr-1.5"></i>Atlanta, GA • abehera35@gatech.edu</span>
+                                    <span class="text-gtgold font-mono text-[11px]">BSEE Class of 2030</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Engineering Pillars & Quick Navigation -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-slate-200 pb-6">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">Technical Focus Areas</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Where Physics Meets Practical Hardware</h2>
+                    </div>
+                    <p class="text-sm text-slate-600 max-w-md mt-2 md:mt-0">
+                        My work spans experimental optics, vehicle dashboard UI &amp; custom PCB design, and precision mechanical prototyping.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1: Photonics -->
+                    <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:border-gtgold hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-gtnavy text-gtgold flex items-center justify-center text-xl mb-5 shadow-sm">
+                                <i class="fas fa-wave-square"></i>
+                            </div>
+                            <span class="text-[11px] font-mono uppercase font-bold text-slate-400">The Ohio State University • Battelle</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Photonics &amp; Optical Systems</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                Researched optical true-time-delay systems for phased-array applications in Prof. Betty Lise Anderson’s lab. Applied system matrices and polarization control, repaired a 6-year-old optical output-block failure, and improved infrared detector sensitivity thresholds from ~20 nW to 80 nW.
+                            </p>
+                        </div>
+                        <button onclick="switchTab('research')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-gtnavy hover:text-white text-gtnavy font-bold text-xs transition flex items-center justify-center gap-2">
+                            Read Research Breakdown <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Feature 2: HYTech Dashboard UI & Altium -->
+                    <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:border-gtgold hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-gtnavy text-gtgold flex items-center justify-center text-xl mb-5 shadow-sm">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <span class="text-[11px] font-mono uppercase font-bold text-slate-400">HYTech Racing • Formula SAE Electric</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Dashboard UI &amp; Altium PCB Design</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                Working on the HYTech Racing Dashboard UI and designing custom schematic symbols, IPC footprints, Integrated Libraries (<code class="font-mono text-xs">.IntLib</code>), and custom onboarding PCBs in Altium Designer.
+                            </p>
+                        </div>
+                        <button onclick="switchTab('projects')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-gtnavy hover:text-white text-gtnavy font-bold text-xs transition flex items-center justify-center gap-2">
+                            Explore HYTech &amp; PCB Projects <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Feature 3: Prototyping & Software -->
+                    <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:border-gtgold hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-gtnavy text-gtgold flex items-center justify-center text-xl mb-5 shadow-sm">
+                                <i class="fas fa-cubes"></i>
+                            </div>
+                            <span class="text-[11px] font-mono uppercase font-bold text-slate-400">3D Mechanisms • Python &amp; Streamlit</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Prototyping &amp; Data Applications</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                Fabricating multi-part mechanical assemblies—including a transforming mechanical pawn requiring precision 3D printing, dremeling, sanding, and lubrication—alongside interactive Python/Streamlit data visualization dashboards.
+                            </p>
+                        </div>
+                        <button onclick="switchTab('projects')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-gtnavy hover:text-white text-gtnavy font-bold text-xs transition flex items-center justify-center gap-2">
+                            See Builds &amp; Software <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2: ABOUT ME / BIOGRAPHY & LEADERSHIP
+             ===================================================================== -->
+        <section id="page-about" class="page-section hidden fade-in py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="max-w-3xl mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">Biography &amp; Personal Narrative</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Hands-On Curiosity, Leadership, and Engineering</h1>
+                    <div class="w-20 h-1.5 bg-gtgold mt-4 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+                    <!-- Detailed Narrative -->
+                    <div class="lg:col-span-7 space-y-5 text-slate-700 leading-relaxed text-base bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                        <h2 class="text-xl font-bold text-gtnavy">From Understanding How Things Work to Building Them</h2>
+                        <p>
+                            Growing up in Dublin, Ohio, I was never satisfied with treating technology like a black box. Whether I was adjusting mechanical linkages, experimenting with 3D printing tolerances, or diving into advanced mathematics and physics at Dublin Jerome High School and through dual-enrollment coursework at The Ohio State University (completing Calculus III and earning a 3.925 OSU GPA alongside a 4.53 high school GPA), I always wanted to understand the physical laws governing a system—and then use that knowledge to build something tangible.
+                        </p>
+                        <p>
+                            My formal entry into engineering research began in Professor Betty Lise Anderson’s photonics research laboratory at The Ohio State University, collaborating with the OSU ECE Associate Chair of Instruction and Battelle Memorial Institute researchers on optical true-time-delay systems for phased-array applications. Aligning optical components on a laser bench, applying system matrices and polarization control, building a level-shifting/calibration setup, and diagnosing and repairing a six-year-old optical output-block failure taught me that real-world engineering rarely stays inside a single textbook chapter. You have to understand both the physics of the signal and the practical realities of the hardware processing it.
+                        </p>
+                        <p>
+                            When I arrived at the Georgia Institute of Technology to pursue my Bachelor of Science in Electrical Engineering, I immediately sought out environments where I could continue building alongside ambitious teammates. Joining <strong>HYTech Racing</strong>, Georgia Tech’s Formula SAE Electric team, allowed me to jump directly into both software and hardware—contributing to the vehicle's <strong>Dashboard UI</strong> and designing custom schematic symbols, PCB footprints, and onboarding circuit layouts in <strong>Altium Designer</strong>.
+                        </p>
+                        <p>
+                            Beyond the laboratory and workspace, leadership and competitive athletics have shaped how I collaborate and solve problems under pressure. Serving as <strong>Student Council President</strong> at Dublin Jerome High School—where I led a 40-member council, organized the annual Club Fair for 50+ clubs and 1,500 students, directed $2,000 fundraising initiatives, and coordinated the district's Santa Phones program for 80 teachers—and serving as President of the <strong>Hindu Club</strong> (growing membership from zero to 40+ members and coordinating events for 1,000+ students) taught me how to lead diverse teams with accountability. Similarly, serving as an Officer in <strong>Model United Nations</strong> (mentoring 60+ members and earning Best Delegate at OSUMUN 2024 and MUNUM 2026, plus Outstanding Delegate at MUNUM 2025) sharpened my ability to communicate complex ideas clearly. On the volleyball court, competing as a <strong>15U AAU Boys Volleyball National Champion</strong>, a 16U Steel City Tournament Champion, a Second-Team All-Region/All-OCC varsity outside hitter, and playing Men’s Club Volleyball at Georgia Tech instilled the competitive drive and composure I bring to every engineering challenge.
+                        </p>
+                    </div>
+
+                    <!-- Right Column: Photo Slot 2 + Education & Involvement Cards -->
+                    <div class="lg:col-span-5 space-y-6">
+                        
+                        <!-- PHOTO SLOT 2: VOLLEYBALL ACTION PHOTO (IMG_9886.jpeg / .jpg) -->
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+                            <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/5] flex flex-col items-center justify-center border border-slate-200">
+                                <img id="preview-slot-2" src="IMG_9886.jpeg" data-heic-src="IMG_9886.heic"
+                                     onload="this.style.display='block'; document.getElementById('fallback-slot-2').style.display='none';"
+                                     onerror="tryFallbackImage(this, ['IMG_9886.jpg', 'IMG_9886.JPG', 'IMG_9886.JPEG', 'img_9886.jpg', 'img_9886.jpeg', 'IMG_9886.heic'], 'fallback-slot-2')"
+                                     class="w-full h-full object-cover" alt="Advik Behera Volleyball Action Shot">
+                                
+                                <div id="fallback-slot-2" class="hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-slate-900 via-gtnavy to-slate-800 text-white">
+                                    <i class="fas fa-volleyball-ball text-3xl text-gtgold mb-2"></i>
+                                    <span class="font-bold text-sm">Competitive Volleyball Action Shot</span>
+                                    <span class="text-[11px] font-mono text-gtgold mt-0.5">Varsity &amp; Club Outside Hitter (#4)</span>
+                                </div>
+                            </div>
+                            <div class="mt-2.5 flex justify-between items-center text-xs text-slate-500 px-1">
+                                <span>Varsity &amp; Club Volleyball (#4) • 15U AAU National Champion</span>
+                            </div>
+                        </div>
+
+                        <!-- Academic Profile Card -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                            <h3 class="font-bold text-gtnavy text-base flex items-center gap-2">
+                                <i class="fas fa-graduation-cap text-gtgold"></i> Education &amp; Academic Foundation
+                            </h3>
+                            <div class="space-y-3 text-sm">
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="flex justify-between font-bold text-slate-900">
+                                        <span>Georgia Institute of Technology</span>
+                                        <span class="text-xs font-mono text-gtnavy">Expected May 2030</span>
+                                    </div>
+                                    <p class="text-xs text-slate-600 mt-0.5">B.S. in Electrical Engineering (BSEE)</p>
+                                    <p class="text-xs text-slate-500 mt-1.5">
+                                        <strong>Coursework Exposure:</strong> ECE 1100 (Intro to ECE), CS 1301 (Intro to Computing in Python), MATH 1554 (Linear Algebra), Economics, Digital Audio &amp; Music Technology.
+                                    </p>
+                                </div>
+
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="flex justify-between font-bold text-slate-900">
+                                        <span>The Ohio State University &amp; CSCC</span>
+                                        <span class="text-xs font-mono text-gtnavy">2024 – 2026</span>
+                                    </div>
+                                    <p class="text-xs text-slate-600 mt-0.5">OSU GPA: 3.925 (including Calculus III) • CSCC GPA: 4.00</p>
+                                </div>
+
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="flex justify-between font-bold text-slate-900">
+                                        <span>Dublin Jerome High School</span>
+                                        <span class="text-xs font-mono text-gtnavy">Graduated May 2026</span>
+                                    </div>
+                                    <p class="text-xs text-slate-600 mt-0.5">GPA: 4.53 • Rank: 13 / 497 • ACT: 36 • SAT: 1540</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Campus Organizations -->
+                        <div class="bg-gtnavy text-white p-6 rounded-2xl shadow-sm space-y-3">
+                            <h3 class="font-bold text-gtgold text-sm uppercase tracking-wider font-mono">Georgia Tech Organizations</h3>
+                            <ul class="space-y-2 text-xs text-slate-200">
+                                <li class="flex items-center gap-2"><i class="fas fa-car-battery text-gtgold w-4"></i> <strong>HYTech Racing:</strong> Formula SAE Electric (Dashboard UI &amp; Altium PCB)</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-atom text-gtgold w-4"></i> <strong>Nanotechnology &amp; Photonics Society (NPS):</strong> Active Member</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-users text-gtgold w-4"></i> <strong>Society of Asian Scientists &amp; Engineers (SASE):</strong> Member</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-volleyball-ball text-gtgold w-4"></i> <strong>GT Men's Club Volleyball:</strong> Competitive Player</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 3: PHOTONICS & OPTICAL SYSTEMS RESEARCH
+             ===================================================================== -->
+        <section id="page-research" class="page-section hidden fade-in py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">The Ohio State University • Battelle Collaboration</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Exploring Photonics: Research in Optical Systems</h1>
+                    <div class="w-20 h-1.5 bg-gtgold mt-4 rounded-full"></div>
+                </div>
+
+                <!-- Research Overview Banner -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 mb-12">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="bg-gtnavy text-gtgold text-xs font-mono font-bold px-3 py-1 rounded-md">Photonics Research Associate (2024–2026)</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-md">Prof. Betty Lise Anderson's Lab</span>
+                                <span class="bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold px-3 py-1 rounded-md">Battelle Memorial Institute Collaboration</span>
+                            </div>
+                            <h2 class="text-2xl font-bold text-slate-900">Optical True-Time-Delay Systems for Phased-Array Applications</h2>
+                            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                                Phased-array antennas steer radio frequency (RF) beams electronically without physically rotating an antenna dish by controlling the timing of signals arriving at each antenna element. Traditional electronic phase shifters suffer from "beam squint" across wide bandwidths, where different frequencies point in slightly different directions. <strong>Optical True-Time-Delay (TTD)</strong> solves this problem by converting RF signals into optical signals and routing the light through physical path-length delays before converting them back into electrical signals.
+                            </p>
+                            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                                Working as a Photonics Research Associate at The Ohio State University in collaboration with the OSU ECE Associate Chair of Instruction (Prof. Betty Lise Anderson) and Battelle Memorial Institute researchers, I conducted hands-on experimental optics research focused on system matrices, polarization control, optical alignment, infrared detection, and electronic signal calibration.
+                            </p>
+                        </div>
+
+                        <!-- PHOTO SLOT 3: OPTICS LAB PHOTO (IMG_0024.jpg / .jpeg) -->
+                        <div class="lg:col-span-5">
+                            <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/3] flex flex-col items-center justify-center border-2 border-gtgold/40 shadow-md">
+                                <img id="preview-slot-3" src="IMG_0024.jpg" data-heic-src="IMG_0024.heic"
+                                     onload="this.style.display='block'; document.getElementById('fallback-slot-3').style.display='none';"
+                                     onerror="tryFallbackImage(this, ['IMG_0024.jpeg', 'IMG_0024.JPG', 'IMG_0024.JPEG', 'img_0024.jpg', 'img_0024.jpeg'], 'fallback-slot-3')"
+                                     class="w-full h-full object-cover" alt="Advik Behera Aligning Optical Table at OSU Photonics Lab">
+                                
+                                <!-- Custom Technical SVG Diagram of Optical True-Time-Delay & IR Detector -->
+                                <div id="fallback-slot-3" class="hidden w-full h-full flex-col items-center justify-center p-5 text-center bg-slate-900 text-white">
+                                    <svg class="w-full max-w-[280px] h-32 mb-2" viewBox="0 0 320 120" fill="none">
+                                        <rect x="10" y="45" width="55" height="30" rx="4" fill="#003057" stroke="#B3A369" stroke-width="2"/>
+                                        <text x="37" y="64" fill="#fff" font-size="9" text-anchor="middle" font-family="monospace">IR LASER</text>
+                                        <path d="M65 60 L115 60 L135 30 L175 90 L195 60 L235 60" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4 2"/>
+                                        <circle cx="135" cy="30" r="5" fill="#B3A369"/>
+                                        <circle cx="175" cy="90" r="5" fill="#B3A369"/>
+                                        <text x="155" y="18" fill="#B3A369" font-size="8" text-anchor="middle" font-family="monospace">Optical Delay Path</text>
+                                        <rect x="235" y="40" width="75" height="40" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+                                        <text x="272" y="57" fill="#38bdf8" font-size="8" text-anchor="middle" font-family="monospace">IR DETECTOR</text>
+                                        <text x="272" y="70" fill="#94a3b8" font-size="7" text-anchor="middle" font-family="monospace">20nW → 80nW</text>
+                                    </svg>
+                                    <span class="font-bold text-xs text-gtgold font-mono">Optical Alignment &amp; True-Time-Delay Setup</span>
+                                </div>
+                            </div>
+                            <div class="mt-2 flex justify-between items-center text-xs text-slate-500 px-1">
+                                <span>Optical alignment &amp; calibration in the OSU Photonics Lab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specific Technical Contributions Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200">
+                        <div class="w-10 h-10 rounded-lg bg-gtnavy/10 text-gtnavy flex items-center justify-center font-bold mb-4">01</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Infrared Detector Sensitivity &amp; Diffusion Optics</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Worked directly on improving the sensitivity of an infrared photodetector setup and modifying internal diffusion optics to improve experimental performance. Through systematic hardware adjustments and calibration, the measured detection threshold improved from approximately <strong>20 nW to 80 nW</strong>.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200">
+                        <div class="w-10 h-10 rounded-lg bg-gtnavy/10 text-gtnavy flex items-center justify-center font-bold mb-4">02</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Level-Shifting &amp; Calibration Setup</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Applied system matrices, polarization control, and precision optical alignment while designing and rebuilding a level-shifting and calibration circuit setup. Gained hands-on experience in electronic signal conditioning and hardware troubleshooting at the interface between optical components and electronic circuits.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200">
+                        <div class="w-10 h-10 rounded-lg bg-gtnavy/10 text-gtnavy flex items-center justify-center font-bold mb-4">03</div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Diagnosing 6-Year-Old Output-Block Failure</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Diagnosed and repaired a six-year-old optical output-block failure in the laboratory system, restoring full experimental functionality and presenting our optical alignment and hardware troubleshooting solutions to OSU and Battelle research collaborators.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 4: TECHNICAL PROJECTS & DISCOVERY PROJECT FEATURE
+             ===================================================================== -->
+        <section id="page-projects" class="page-section hidden fade-in py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">Scalable Engineering Portfolio</span>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Technical Projects &amp; Hardware Builds</h1>
+                        <div class="w-20 h-1.5 bg-gtgold mt-4 rounded-full"></div>
+                    </div>
+                    <p class="text-xs font-mono text-slate-500 mt-4 md:mt-0 bg-white px-3.5 py-2 rounded-lg border border-slate-200">
+                        <i class="fas fa-layer-group text-gtgold mr-1.5"></i>Designed to scale across my undergraduate career at GT
+                    </p>
+                </div>
+
+                <div class="space-y-10">
+
+                    <!-- PROJECT 1: HYTECH RACING DASHBOARD UI -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-9 shadow-sm border border-slate-200">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-4">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="bg-gtnavy text-gtgold text-xs font-mono font-bold px-3 py-1 rounded">HYTech Racing • Formula SAE Electric</span>
+                                    <span class="bg-emerald-50 text-emerald-700 text-xs font-semibold px-3 py-1 rounded border border-emerald-200">Ongoing Involvement</span>
+                                </div>
+                                <h2 class="text-2xl font-bold text-slate-900">1. HYTech Racing Dashboard UI Development</h2>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Motivation &amp; Context:</strong> HYTech Racing designs and builds a high-performance electric Formula SAE racecar at Georgia Tech. An intuitive, responsive Dashboard User Interface (UI) is essential for presenting critical vehicle status, telemetry, and operational feedback clearly to the driver and engineering team.
+                                </p>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Technical Approach &amp; My Contributions:</strong> Working with the HYTech Racing software and electrical subteams, I have been contributing to the development of the <strong>Dashboard UI</strong>. Navigating the team's repository and codebase in Visual Studio Code, I have worked on structuring and refining the interface layout and display logic so vehicle data can be visualized cleanly and reliably.
+                                </p>
+                                <div class="flex flex-wrap gap-2 pt-1">
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Dashboard UI</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Visual Studio Code</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Git &amp; GitHub</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Telemetry Visualization</span>
+                                </div>
+                            </div>
+
+                            <!-- PHOTO SLOT 4: HYTECH DASHBOARD UI SCREENSHOT (IMG_2890.jpeg / .jpg) -->
+                            <div class="lg:col-span-5">
+                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/3] flex flex-col items-center justify-center border border-slate-300">
+                                    <img id="preview-slot-4" src="IMG_2890.jpeg" data-heic-src="IMG_2890.heic"
+                                         onload="this.style.display='block'; document.getElementById('fallback-slot-4').style.display='none';"
+                                         onerror="tryFallbackImage(this, ['IMG_2890.jpg', 'IMG_2890.JPEG', 'IMG_2890.JPG', 'img_2890.jpeg', 'img_2890.jpg', 'IMG_2890.heic', 'dashboard_code.jpg'], 'fallback-slot-4')"
+                                         class="w-full h-full object-cover" alt="HYTech Racing Dashboard UI">
+                                    
+                                    <div id="fallback-slot-4" class="hidden w-full h-full flex-col items-center justify-center p-5 text-center bg-slate-900 text-white">
+                                        <svg class="w-36 h-24 mb-2" viewBox="0 0 200 110" fill="none">
+                                            <rect x="15" y="15" width="170" height="80" rx="6" fill="#0f172a" stroke="#B3A369" stroke-width="2"/>
+                                            <circle cx="28" cy="27" r="3" fill="#ef4444"/>
+                                            <circle cx="38" cy="27" r="3" fill="#eab308"/>
+                                            <circle cx="48" cy="27" r="3" fill="#22c55e"/>
+                                            <text x="100" y="55" fill="#38bdf8" font-size="9" text-anchor="middle" font-family="monospace">&lt;DashboardUI /&gt;</text>
+                                            <text x="100" y="72" fill="#B3A369" font-size="8" text-anchor="middle" font-family="monospace">HYTech Telemetry Display</text>
+                                        </svg>
+                                        <span class="font-bold text-xs text-gtgold font-mono">HYTech Dashboard UI</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2 flex justify-between items-center text-xs text-slate-500 px-1">
+                                    <span>HYTech Racing Dashboard UI Development</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 2: ALTIUM DESIGNER PCB & COMPONENT LIBRARIES -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-9 shadow-sm border border-slate-200">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-4">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="bg-gtnavy text-gtgold text-xs font-mono font-bold px-3 py-1 rounded">ECAD &amp; PCB Engineering</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded">HYTech Racing Onboarding &amp; Libraries</span>
+                                </div>
+                                <h2 class="text-2xl font-bold text-slate-900">2. Altium Designer PCB Layout &amp; Component Libraries</h2>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Problem &amp; Engineering Need:</strong> Designing reliable custom printed circuit boards (PCBs) requires accurate schematic symbols, verified IPC footprints, and clean multi-layer trace routing with proper ground pours and design-rule verification.
+                                </p>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Technical Execution:</strong> Working in <strong>Altium Designer</strong> for HYTech Racing, I designed custom schematic symbol libraries (<code class="font-mono text-xs">.SchLib</code>), 2D/3D PCB component footprints (<code class="font-mono text-xs">.PcbLib</code>), and compiled unified <strong>Integrated Libraries (<code class="font-mono text-xs">.IntLib</code>)</strong>. In addition, I completed my custom <strong>Keychain Onboarding PCB Project</strong> (<code class="font-mono text-xs">555_Timer.SchDoc</code> &amp; <code class="font-mono text-xs">PCB1.PcbDoc</code>)—capturing a 555 timer LED circuit schematic, defining a custom board outline, placing SMD components and diodes, and routing top/bottom copper layers with polygon pours.
+                                </p>
+                                <div class="flex flex-wrap gap-2 pt-1">
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Altium Designer</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">555 Timer Custom PCB</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Schematic Symbols (.SchLib)</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">PCB Footprints (.PcbLib)</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Integrated Libraries (.IntLib)</span>
+                                </div>
+                            </div>
+
+                            <!-- PHOTO SLOT 5: ALTIUM DESIGNER PHOTO (IMG_3452.jpeg / .jpg) -->
+                            <div class="lg:col-span-5">
+                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/3] flex flex-col items-center justify-center border border-slate-300">
+                                    <img id="preview-slot-5" src="IMG_3452.jpeg" data-heic-src="IMG_3452.heic"
+                                         onload="this.style.display='block'; document.getElementById('fallback-slot-5').style.display='none';"
+                                         onerror="tryFallbackImage(this, ['IMG_3452.jpg', 'IMG_3452.JPEG', 'IMG_3452.JPG', 'img_3452.jpeg', 'img_3452.jpg', 'IMG_3452.heic', 'IMG_2687.jpg', 'IMG_2687.jpeg'], 'fallback-slot-5')"
+                                         class="w-full h-full object-cover" alt="Altium Designer PCB Layout">
+                                    
+                                    <div id="fallback-slot-5" class="hidden w-full h-full flex-col items-center justify-center p-5 text-center bg-slate-950 text-white">
+                                        <svg class="w-32 h-24 mb-2" viewBox="0 0 160 110" fill="none">
+                                            <rect x="45" y="25" width="70" height="60" rx="3" fill="#0f172a" stroke="#22c55e" stroke-width="1.5"/>
+                                            <circle cx="55" cy="35" r="3" fill="#38bdf8"/>
+                                            <text x="80" y="58" fill="#22c55e" font-size="8" text-anchor="middle" font-family="monospace">555 PCB</text>
+                                        </svg>
+                                        <span class="font-bold text-xs text-gtgold font-mono">Altium Keychain Onboarding PCB</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2 flex justify-between items-center text-xs text-slate-500 px-1">
+                                    <span>Custom PCB &amp; Component Design in Altium</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 3: TRANSFORMING MECHANICAL PAWN & 3D PROTOTYPING -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-9 shadow-sm border border-slate-200">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-4">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="bg-gtnavy text-gtgold text-xs font-mono font-bold px-3 py-1 rounded">Mechanical Prototyping &amp; Additive Manufacturing</span>
+                                </div>
+                                <h2 class="text-2xl font-bold text-slate-900">3. Transforming Mechanical Pawn &amp; Precision Tolerance Fitting</h2>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Motivation:</strong> Printing a static 3D model is straightforward, but fabricating a compact multi-part mechanical assembly with sliding joints, internal springs, and locking linkages requires accounting for real-world friction, resin/filament tolerances, and surface roughness.
+                                </p>
+                                <p class="text-slate-700 text-sm leading-relaxed">
+                                    <strong>Process &amp; Post-Processing:</strong> I built and refined a multi-tier <strong>transforming mechanical pawn</strong> assembly using 3D printing and FreeCAD modeling. Because raw printed parts bind along tight sliding interfaces, I performed extensive hands-on mechanical post-processing—precision <strong>sanding, dremeling internal channels, lubricating contact surfaces, and tuning spring tension</strong>—across multiple assembly iterations until the transforming mechanism expanded and locked smoothly.
+                                </p>
+                                <div class="flex flex-wrap gap-2 pt-1">
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">3D Printing &amp; FreeCAD</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Sliding Fits &amp; Clearances</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Dremeling &amp; Sanding</span>
+                                    <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Lubrication &amp; Assembly</span>
+                                </div>
+                            </div>
+
+                            <!-- PHOTO SLOT 6: TRANSFORMING PAWN PHOTO (IMG_3450.jpg / .jpeg) -->
+                            <div class="lg:col-span-5">
+                                <div class="photo-slot relative rounded-xl overflow-hidden bg-slate-900 aspect-[4/3] flex flex-col items-center justify-center border border-slate-300">
+                                    <img id="preview-slot-6" src="IMG_3450.jpg" data-heic-src="IMG_3450.heic"
+                                         onload="this.style.display='block'; document.getElementById('fallback-slot-6').style.display='none';"
+                                         onerror="tryFallbackImage(this, ['IMG_3450.jpeg', 'IMG_3450.JPG', 'IMG_3450.JPEG', 'img_3450.jpg', 'img_3450.jpeg'], 'fallback-slot-6')"
+                                         class="w-full h-full object-cover" alt="3D Printed Transforming Mechanical Pawn">
+                                    
+                                    <div id="fallback-slot-6" class="hidden w-full h-full flex-col items-center justify-center p-5 text-center bg-slate-900 text-white">
+                                        <i class="fas fa-chess-pawn text-4xl text-gtgold mb-2"></i>
+                                        <span class="font-bold text-xs text-gtgold font-mono">Transforming Mechanical Pawn</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2 flex justify-between items-center text-xs text-slate-500 px-1">
+                                    <span>Assembled 3D-printed transforming mechanical pawn</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 4: PYTHON & STREAMLIT DATA APPLICATION -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-9 shadow-sm border border-slate-200">
+                        <div class="flex flex-wrap items-center gap-2 mb-3">
+                            <span class="bg-gtnavy text-gtgold text-xs font-mono font-bold px-3 py-1 rounded">CS 1301 • Software &amp; Data Visualization</span>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-900 mb-3">4. Interactive Gaming Statistics Web Application (Python &amp; Streamlit)</h2>
+                        <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                            Developed a multi-page interactive web application in <strong>Python</strong> using <strong>Streamlit</strong>, <strong>Pandas</strong>, and <strong>Plotly</strong>. The application integrates API requests, JSON/CSV datasets, and interactive user survey inputs to dynamically filter and visualize gaming performance metrics. Deployed via GitHub and Streamlit Community Cloud, this project strengthened my ability to build clean software interfaces for analyzing and presenting structured data.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Python</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Streamlit</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Pandas &amp; Plotly</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">REST APIs &amp; JSON/CSV</span>
+                            <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded text-xs font-mono">Git &amp; GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 5: REQUIRED ECE 1100 DISCOVERY PROJECT FEATURE -->
+                    <div class="bg-gradient-to-br from-gtnavyalt via-gtnavy to-slate-900 text-white rounded-2xl p-8 sm:p-10 shadow-xl border-2 border-gtgold">
+                        <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-white/15 pb-5">
+                            <div>
+                                <span class="bg-gtgold text-gtnavy text-xs font-mono font-extrabold px-3 py-1 rounded uppercase">
+                                    ECE 1100 Discovery Project Feature
+                                </span>
+                                <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Individual Discovery Project Showcase</h2>
+                            </div>
+                            <span class="text-xs font-mono bg-white/10 border border-white/20 px-3.5 py-1.5 rounded-lg text-gtgoldlight">
+                                <i class="fas fa-sync-alt mr-1.5"></i>Structured for Discovery Showcase Update
+                            </span>
+                        </div>
+
+                        <p class="text-slate-200 text-sm leading-relaxed mb-6">
+                            <em>Note for ECE 1100 Reviewers:</em> Per the Published ePortfolio assignment guidelines, this dedicated Discovery Project Feature module is architected with all five required Design Thinking &amp; Showcase sections and will be populated with final testing metrics and prototype photography ahead of the Discovery Project Showcase.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-sm">
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-5">
+                                <h3 class="font-bold text-gtgold mb-2 font-mono text-xs uppercase">1. The Problem</h3>
+                                <p class="text-slate-300 text-xs leading-relaxed">
+                                    Defines the core engineering challenge, user/system constraints, and why solving this problem matters in a practical electrical and computer engineering context.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-5">
+                                <h3 class="font-bold text-gtgold mb-2 font-mono text-xs uppercase">2. The Process</h3>
+                                <p class="text-slate-300 text-xs leading-relaxed">
+                                    Documents initial ideation, schematic/CAD planning, component selection, iterative breadboarding, and the design trade-offs navigated during development.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-5">
+                                <h3 class="font-bold text-gtgold mb-2 font-mono text-xs uppercase">3. Technical Implementation</h3>
+                                <p class="text-slate-300 text-xs leading-relaxed">
+                                    Details the hardware architecture, sensors, circuit design, Altium/3D-printed components, and embedded software used to construct the prototype.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-5">
+                                <h3 class="font-bold text-gtgold mb-2 font-mono text-xs uppercase">4. The Outcome</h3>
+                                <p class="text-slate-300 text-xs leading-relaxed">
+                                    Presents quantitative measurements, functional verification, what worked as predicted, and which edge cases required hardware or firmware adjustments.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-5 md:col-span-2">
+                                <h3 class="font-bold text-gtgold mb-2 font-mono text-xs uppercase">5. Engineering Reflection</h3>
+                                <p class="text-slate-300 text-xs leading-relaxed">
+                                    Synthesizes key lessons learned, how this project connects classroom ECE fundamentals to hands-on system integration, and next steps for future iterations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 5: CAREER GOALS & ECE ROADMAP
+             ===================================================================== -->
+        <section id="page-career" class="page-section hidden fade-in py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">Long-Term Vision &amp; ECE Roadmap</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Career Goals: Engineering Physical Signals</h1>
+                    <div class="w-20 h-1.5 bg-gtgold mt-4 rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
+                    <div class="lg:col-span-8 bg-white rounded-2xl p-8 shadow-sm border border-slate-200 space-y-5 text-slate-700 leading-relaxed">
+                        <h2 class="text-2xl font-bold text-gtnavy">Where I Am Heading as an Electrical Engineer</h2>
+                        <p>
+                            My overarching career goal is to design and build advanced hardware systems that manipulate, detect, and process physical signals—particularly at the intersection of <strong>photonics and optical engineering, RF/phased-array electromagnetics, and electronic circuits</strong>. Rather than locking myself into a narrow job title during my first year, I am intentionally building a broad, rigorous foundation across physical optics and electronic hardware so I can bridge the gap between device physics and complete engineering systems.
+                        </p>
+                        <p>
+                            My research experience with optical true-time-delay systems at The Ohio State University showed me the transformative potential of photonics in high-bandwidth satellite communications and sensing. Simultaneously, my work with HYTech Racing at Georgia Tech—contributing to the vehicle Dashboard UI and designing custom schematic symbols, footprints, and PCB layouts in Altium Designer—has grounded me in the practical realities of reliable electronic hardware and telemetry software. Moving forward, I want to combine these threads: developing systems where high-speed electronics, custom PCBs, and optical or RF components work together seamlessly.
+                        </p>
+                        <p>
+                            <strong>Near-Term Internship &amp; Research Target (Summer 2027):</strong> My primary near-term milestone is securing an undergraduate research position or R&amp;D engineering internship for Summer 2027 focused on photonics, optical communications, or mixed-signal hardware at organizations such as <strong>Corning</strong>, <strong>Analog Devices</strong>, <strong>Battelle</strong>, or a specialized university/national research laboratory.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-4 bg-gtnavy text-white rounded-2xl p-7 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-mono uppercase text-gtgold font-bold">Target Technical Domains</span>
+                            <h3 class="text-xl font-bold mt-1 mb-5">Core Career Interests</h3>
+                            <ul class="space-y-4 text-sm">
+                                <li class="border-b border-white/10 pb-3">
+                                    <strong class="text-gtgold block">Photonics &amp; Optical Systems</strong>
+                                    <span class="text-xs text-slate-300">Optical communications, true-time-delay beamforming, photonic devices, and optical sensing.</span>
+                                </li>
+                                <li class="border-b border-white/10 pb-3">
+                                    <strong class="text-gtgold block">RF &amp; Phased-Array Antennas</strong>
+                                    <span class="text-xs text-slate-300">Microwave engineering, reconfigurable antennas, and electromagnetic signal control.</span>
+                                </li>
+                                <li>
+                                    <strong class="text-gtgold block">Electronics &amp; Embedded Hardware</strong>
+                                    <span class="text-xs text-slate-300">Custom PCB layout, analog/digital signal conditioning, and sensor instrumentation.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-white/15 text-xs font-mono text-slate-300">
+                            Target Organizations: Corning • Analog Devices • Battelle • Optical/RF Research Labs
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step-by-Step Roadmap ("From Here to There") -->
+                <h3 class="text-xl font-extrabold text-slate-900 mb-6">How I Will Get From Here to There: My Georgia Tech ECE Roadmap</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-gtnavy shadow-sm">
+                        <span class="text-xs font-mono font-bold text-gtnavy uppercase">Phase 1 • Years 1–2</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1 mb-2">Core Theory &amp; Hands-On Onboarding</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Master Multivariable Calculus, Differential Equations, Circuit Analysis, and Signals &amp; Systems. Deepen my contributions within HYTech Racing by progressing from Dashboard UI development and Altium component libraries to full custom vehicle PCB schematic capture and layout.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-gtgold shadow-sm">
+                        <span class="text-xs font-mono font-bold text-gtgoldhover uppercase">Phase 2 • Years 2–3</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1 mb-2">Undergraduate Research &amp; Internships</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Pursue Electromagnetics, Semiconductor Devices, and Optical Engineering coursework at Georgia Tech. Engage in undergraduate photonics/RF research (such as VIP or faculty labs through the Nanotechnology &amp; Photonics Society) and complete a Summer 2027 technical internship at Corning, Analog Devices, or Battelle.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-emerald-600 shadow-sm">
+                        <span class="text-xs font-mono font-bold text-emerald-700 uppercase">Phase 3 • Years 3–4 &amp; Beyond</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-1 mb-2">Advanced Specialization &amp; Capstone</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Take senior-level electives in optical systems, microwave circuits, and embedded hardware integration. Lead complex subsystem designs and transition into advanced R&amp;D engineering or graduate research in photonics and electromagnetic systems.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 6: RESUME & CONTACT
+             ===================================================================== -->
+        <section id="page-resume" class="page-section hidden fade-in py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-gtnavy font-bold">Curriculum Vitae &amp; Networking</span>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Resume &amp; Contact Information</h1>
+                        <div class="w-20 h-1.5 bg-gtgold mt-4 rounded-full"></div>
+                    </div>
+                    <div class="flex flex-wrap gap-3 mt-4 md:mt-0 print:hidden">
+                        <button onclick="downloadResumeFile()" class="bg-gtnavy hover:bg-gtnavyalt text-white font-bold px-5 py-2.5 rounded-xl text-xs shadow transition flex items-center gap-2 cursor-pointer">
+                            <i class="fas fa-download text-gtgold"></i> Download PDF Resume
+                        </button>
+                        <a id="open-resume-tab-link" href="./Resume%3A%20Advik%20Behera.pdf" target="_blank" rel="noopener" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold px-4 py-2.5 rounded-xl text-xs transition flex items-center gap-2">
+                            <i class="fas fa-external-link-alt text-gtnavy"></i> Open PDF in New Tab
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                    
+                    <!-- Direct Embedded PDF Viewer Showing Your Exact Uploaded Resume -->
+                    <div class="lg:col-span-8 bg-white rounded-2xl p-4 sm:p-6 shadow-md border border-slate-200 flex flex-col">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-file-pdf text-red-600 text-lg"></i>
+                                <span class="font-bold text-sm text-slate-800">Advik Behera — Resume (PDF)</span>
+                            </div>
+                            <button onclick="downloadResumeFile()" class="text-xs font-mono text-gtnavy hover:underline bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg transition font-semibold">
+                                <i class="fas fa-download mr-1"></i>Save Copy
+                            </button>
+                        </div>
+
+                        <!-- Embedded PDF Viewer -->
+                        <div class="w-full bg-slate-900 rounded-xl overflow-hidden border border-slate-300" style="height: 920px;">
+                            <iframe id="resume-pdf-viewer" src="./Resume%3A%20Advik%20Behera.pdf#toolbar=1&navpanes=0&scrollbar=1&view=FitH" class="w-full h-full border-0" title="Advik Behera Resume PDF"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Contact Details & Quick Summary -->
+                    <div class="lg:col-span-4 space-y-6">
+                        <div class="bg-gtnavy text-white rounded-2xl p-7 shadow-md space-y-5">
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-gtgold font-bold">Get In Touch</span>
+                                <h2 class="text-xl font-bold mt-1">Contact Information</h2>
+                                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                                    Feel free to reach out regarding Summer 2027 photonics/hardware internship opportunities, research collaborations, or engineering projects.
+                                </p>
+                            </div>
+
+                            <div class="space-y-3.5 text-sm pt-2 border-t border-white/15">
+                                <a href="mailto:abehera35@gatech.edu" class="flex items-center gap-3.5 p-3 rounded-xl bg-white/5 hover:bg-white/15 transition">
+                                    <div class="w-9 h-9 rounded-lg bg-gtgold text-gtnavy flex items-center justify-center font-bold">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <span class="text-[11px] font-mono text-gtgoldlight block">Georgia Tech Email</span>
+                                        <span class="font-semibold text-white text-xs sm:text-sm">abehera35@gatech.edu</span>
+                                    </div>
+                                </a>
+
+                                <div class="flex items-center gap-3.5 p-3 rounded-xl bg-white/5">
+                                    <div class="w-9 h-9 rounded-lg bg-gtgold/20 text-gtgold flex items-center justify-center font-bold">
+                                        <i class="fas fa-university"></i>
+                                    </div>
+                                    <div>
+                                        <span class="text-[11px] font-mono text-gtgoldlight block">Institution &amp; Major</span>
+                                        <span class="font-semibold text-white text-xs sm:text-sm">Georgia Tech • B.S. Electrical Engineering</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3.5 p-3 rounded-xl bg-white/5">
+                                    <div class="w-9 h-9 rounded-lg bg-gtgold/20 text-gtgold flex items-center justify-center font-bold">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <span class="text-[11px] font-mono text-gtgoldlight block">Location</span>
+                                        <span class="font-semibold text-white text-xs sm:text-sm">711 Techwood Dr NW, Atlanta, GA 30318</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="pt-2">
+                                <button onclick="downloadResumeFile()" class="w-full py-3 px-4 rounded-xl bg-gtgold hover:bg-gtgoldhover text-gtnavy font-extrabold text-xs transition flex items-center justify-center gap-2 shadow">
+                                    <i class="fas fa-file-download"></i> Download Resume PDF
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-3">
+                            <h3 class="font-bold text-gtnavy text-sm uppercase tracking-wider font-mono">Key Technical Skills</h3>
+                            <div class="space-y-2 text-xs text-slate-600">
+                                <p><strong class="text-slate-900">Photonics &amp; Lab:</strong> Optical Systems, Experimental Optics, True-Time-Delay, System Matrices, Polarization Control, Optical Alignment, Infrared Cameras, Microscopy</p>
+                                <p><strong class="text-slate-900">Hardware &amp; ECAD:</strong> Altium Designer (Schematic Symbols, Footprints, <code class="font-mono">.IntLib</code>, Multi-Layer PCB Layout), Level-Shifting Circuits, 3D Printing &amp; Mechanical Tolerancing</p>
+                                <p><strong class="text-slate-900">Software &amp; Tools:</strong> Python (Pandas, Plotly, Streamlit), Dashboard UI Development, FreeCAD, Visual Studio Code, Git &amp; GitHub</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gtnavyalt text-slate-400 py-8 border-t border-gtgold/30 mt-16 print:hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="flex items-center gap-3">
+                <div class="w-7 h-7 rounded-lg bg-gtnavy text-gtgold font-bold flex items-center justify-center border border-gtgold/40">AB</div>
+                <span><strong>Advik Behera</strong> • Georgia Institute of Technology • B.S. Electrical Engineering</span>
+            </div>
+            <div class="flex items-center gap-4 font-mono text-[11px]">
+                <a href="mailto:abehera35@gatech.edu" class="hover:text-gtgold transition">abehera35@gatech.edu</a>
+                <span>•</span>
+                <span>ECE 1100 ePortfolio</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS FOR NAVIGATION, IMAGE FALLBACKS & RESUME DOWNLOAD -->
+    <script>
+        // Tab Switching Logic
+        function switchTab(tabId) {
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.classList.add('hidden');
+            });
+            const activeSection = document.getElementById('page-' + tabId);
+            if (activeSection) {
+                activeSection.classList.remove('hidden');
+            }
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-gtnavy', 'shadow-sm', 'font-bold');
+                btn.classList.add('text-slate-600', 'font-semibold');
+            });
+            const activeBtn = document.getElementById('nav-' + tabId);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-600', 'font-semibold');
+                activeBtn.classList.add('bg-white', 'text-gtnavy', 'shadow-sm', 'font-bold');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smart Multi-Extension Fallback Loader (.jpeg, .jpg, .JPG, .JPEG, .heic)
+        function tryFallbackImage(imgElement, fallbackList, fallbackContainerId) {
+            if (!imgElement.dataset.fallbackIndex) {
+                imgElement.dataset.fallbackIndex = "0";
+            }
+            let idx = parseInt(imgElement.dataset.fallbackIndex, 10);
+            if (idx < fallbackList.length) {
+                const nextCandidate = fallbackList[idx];
+                imgElement.dataset.fallbackIndex = (idx + 1).toString();
+                if (nextCandidate.toLowerCase().endsWith('.heic') && typeof heic2any !== 'undefined') {
+                    fetch(nextCandidate)
+                        .then(res => {
+                            if (!res.ok) throw new Error('HEIC not found');
+                            return res.blob();
+                        })
+                        .then(blob => heic2any({ blob, toType: 'image/jpeg', quality: 0.9 }))
+                        .then(convertedBlob => {
+                            const blobToUse = Array.isArray(convertedBlob) ? convertedBlob[0] : convertedBlob;
+                            imgElement.src = URL.createObjectURL(blobToUse);
+                            imgElement.style.display = 'block';
+                            const fb = document.getElementById(fallbackContainerId);
+                            if (fb) fb.style.display = 'none';
+                        })
+                        .catch(() => tryFallbackImage(imgElement, fallbackList, fallbackContainerId));
+                } else {
+                    imgElement.src = nextCandidate;
+                }
+            } else {
+                imgElement.style.display = 'none';
+                const fb = document.getElementById(fallbackContainerId);
+                if (fb) {
+                    fb.classList.remove('hidden');
+                    fb.style.display = 'flex';
+                }
+            }
+        }
+
+        // Reliable Resume PDF Downloader (Handles "Resume: Advik Behera.pdf" with URL encoding)
+        async function downloadResumeFile() {
+            const candidatePaths = [
+                './Resume%3A%20Advik%20Behera.pdf',
+                'Resume%3A%20Advik%20Behera.pdf',
+                './Resume:%20Advik%20Behera.pdf',
+                './Advik_Behera_Resume.pdf',
+                './resume.pdf'
+            ];
+
+            for (const path of candidatePaths) {
+                try {
+                    const response = await fetch(path);
+                    if (response.ok) {
+                        const blob = await response.blob();
+                        const blobUrl = URL.createObjectURL(blob);
+                        const a = document.createElement('a');
+                        a.href = blobUrl;
+                        a.download = 'Advik_Behera_Resume.pdf';
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                        setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+                        return;
+                    }
+                } catch (err) {
+                    // Continue trying next candidate path
+                }
+            }
+
+            // Fallback: open directly in a new tab if fetch is restricted
+            window.open('./Resume%3A%20Advik%20Behera.pdf', '_blank');
+        }
+
+        // Automatically verify which PDF URL resolves on GitHub Pages on load
+        window.addEventListener('DOMContentLoaded', async () => {
+            const viewer = document.getElementById('resume-pdf-viewer');
+            const openLink = document.getElementById('open-resume-tab-link');
+            const pdfCandidates = [
+                './Resume%3A%20Advik%20Behera.pdf',
+                './Resume:%20Advik%20Behera.pdf',
+                './Advik_Behera_Resume.pdf'
+            ];
+            for (const candidate of pdfCandidates) {
+                try {
+                    const res = await fetch(candidate, { method: 'HEAD' });
+                    if (res.ok) {
+                        if (viewer) viewer.src = candidate + '#toolbar=1&navpanes=0&scrollbar=1&view=FitH';
+                        if (openLink) openLink.href = candidate;
+                        break;
+                    }
+                } catch (e) {}
+            }
+        });
+    </script>
+</body>
+</html>

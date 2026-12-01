@@ -9,7 +9,7 @@
       --bg: #f6f8fb;
       --surface: #ffffff;
       --text: #111827;
-      --muted: #4b5563;
+      --muted: #374151;
       --accent: #1d4ed8;
       --border: #e5e7eb;
     }
@@ -27,14 +27,14 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     header {
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       border-bottom: 1px solid var(--border);
       backdrop-filter: blur(8px);
     }
@@ -101,12 +101,13 @@
     }
 
     h3 {
-      margin: 0 0 0.4rem;
-      font-size: 1.1rem;
+      margin: 1.15rem 0 0.35rem;
+      font-size: 1.08rem;
+      color: var(--text);
     }
 
     p {
-      margin: 0 0 1rem;
+      margin: 0 0 0.9rem;
       color: var(--muted);
     }
 
@@ -142,12 +143,14 @@
 
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 1.25rem;
-      margin-top: 1rem;
+      margin-top: 1.25rem;
+      align-items: stretch;
     }
 
     .card {
+      min-width: 0;
       border: 1px solid var(--border);
       border-radius: 10px;
       overflow: hidden;
@@ -157,22 +160,31 @@
     }
 
     .card-body {
+      min-width: 0;
       padding: 1rem;
+      flex: 1 1 auto;
+    }
+
+    .card-body h3 {
+      margin-top: 0;
     }
 
     .card-body p {
       margin-bottom: 0;
-      font-size: 0.93rem;
+      font-size: 0.94rem;
     }
 
     figure {
       margin: 0;
+      min-width: 0;
     }
 
     .media-img {
       display: block;
       width: 100%;
-      height: 240px;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      min-width: 0;
       object-fit: cover;
       object-position: center;
       border-radius: 8px;
@@ -183,8 +195,8 @@
     }
 
     figcaption {
-      padding: 0.7rem 1rem;
-      font-size: 0.88rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.89rem;
       color: var(--muted);
       border-top: 1px solid var(--border);
       background: var(--surface);
@@ -221,8 +233,8 @@
           <h1>Advik Behera</h1>
           <p>
             Electrical and Computer Engineering undergraduate at the Georgia Institute of Technology
-            (Atlanta, GA), working across hardware prototyping, embedded UI development, PCB layout,
-            and optical systems.
+            (Atlanta, GA), building hands-on experience across circuit design, PCB layout, embedded
+            interfaces, and optical systems.
           </p>
           <div class="btn-row">
             <a class="btn" href="#discovery">Discovery Project</a>
@@ -238,10 +250,10 @@
     <section id="about">
       <h2>About Me</h2>
       <p>
-        I am an ECE student at Georgia Tech building hands-on engineering experience in Atlanta
-        while maintaining ties to Ohio. Outside coursework and lab work, I play outside hitter for
-        Georgia Tech Club Volleyball, train in the weight room, skateboard, practice cardistry and
-        origami, and produce electronic and algorithmic music.
+        I am an ECE student at Georgia Tech in Atlanta with roots in Ohio. Outside classes and
+        hardware work, I play outside hitter for Georgia Tech Club Volleyball, lift in the weight
+        room, skateboard, practice cardistry and origami, and produce electronic and algorithmic
+        music.
       </p>
       <figure>
         <img src="IMG_2890.jpeg" alt="Advik Behera outside engineering and athletics" class="media-img" />
@@ -263,23 +275,66 @@
 
     <section id="discovery">
       <h2>ECE 1100 Discovery Project: LM555 Flashing Keychain</h2>
+
+      <h3>1. Discovery Project Idea</h3>
       <p>
-        Built a portable flashing LED keychain around an LM555 timer. This project involved configuring
-        the timing circuit, learning Altium Designer schematic capture and PCB layout, and soldering
-        the components onto the board to verify reliable operation.
+        My starting idea for the ECE 1100 Discovery Project was to build a compact, everyday
+        electronic keychain that uses an LM555 timer circuit to drive a flashing LED indicator. I
+        wanted a hands-on project that connected basic analog timing theory with practical circuit
+        design and physical assembly. Rather than leaving the circuit on a breadboard, I aimed to move
+        the design into Altium Designer and solder the components onto a board so the finished
+        keychain could be carried and tested as a working hardware piece.
       </p>
+
+      <h3>2. Project Progress</h3>
+      <p>
+        Progress followed a clear build sequence from circuit concept to physical assembly. First, I
+        mapped out the LM555 timer configuration to generate a periodic flashing output for the LED
+        load. Next, I spent time learning Altium Designer to lay out the circuit cleanly and verify
+        how the components and connections fit together. Finally, I populated and soldered the
+        components onto the board, checking component placement and verifying both the unlit
+        component layout and active illuminated state.
+      </p>
+
+      <h3>3. Project Successes and Failures</h3>
+      <p>
+        A major success was completing the full workflow from circuit planning and Altium Designer
+        layout to soldering a working flashing keychain where the LEDs light up as intended. Along
+        the way, learning Altium Designer from scratch required careful attention to part placement,
+        footprints, and routing rules, and soldering small physical components demanded steady hand
+        control and inspection so joints stayed clean and reliable. Working through layout and
+        assembly details reinforced why careful pre-solder checks save troubleshooting time later.
+      </p>
+
+      <h3>4. ECE Skills Gained</h3>
+      <p>
+        This project strengthened practical skills in analog timing circuits using the LM555 timer,
+        electronic schematic and board layout in Altium Designer, and through-hole or board-level
+        soldering and hardware inspection. It also built confidence in translating a circuit idea into
+        a physical assembly and verifying real-world operation.
+      </p>
+
+      <h3>5. Final Thoughts &amp; Overall Experience</h3>
+      <p>
+        Completing the LM555 flashing keychain was a rewarding experience because it turned abstract
+        circuit behavior into something tangible and functional. It aligns closely with my interest
+        in Circuit Technology and Sensing within Georgia Tech ECE and reinforces my motivation to keep
+        building custom boards and hardware prototypes. I would like to continue refining my PCB
+        design workflow and adding more ambitious circuit features in future projects.
+      </p>
+
       <div class="cards-grid">
         <figure class="card">
-          <img src="IMG_3452.jpeg" alt="LM555 flashing keychain PCB design in Altium Designer" class="media-img" />
-          <figcaption><strong>Altium Designer:</strong> Schematic and PCB layout built while learning Altium.</figcaption>
+          <img src="IMG_3452.jpeg" alt="LM555 flashing keychain design in Altium Designer" class="media-img" />
+          <figcaption><strong>Altium Designer Work:</strong> Circuit and board design created while learning Altium.</figcaption>
         </figure>
         <figure class="card">
           <img src="IMG_3978.jpeg" alt="Completed LM555 flashing keychain with LEDs off showing components" class="media-img" />
-          <figcaption><strong>Keychain (LEDs Off):</strong> Soldered assembly with individual components visible.</figcaption>
+          <figcaption><strong>Keychain (Lights Off):</strong> Soldered assembly with individual components clearly visible.</figcaption>
         </figure>
         <figure class="card">
-          <img src="IMG_3979.jpeg" alt="Completed LM555 flashing keychain with LEDs illuminated" class="media-img" />
-          <figcaption><strong>Keychain (LEDs On):</strong> Active circuit with LEDs turned on.</figcaption>
+          <img src="IMG_3979.jpeg" alt="Completed LM555 flashing keychain with LEDs on" class="media-img" />
+          <figcaption><strong>Keychain (Lights On):</strong> Active flashing keychain with LEDs illuminated.</figcaption>
         </figure>
       </div>
     </section>
@@ -312,8 +367,8 @@
           <div class="card-body">
             <h3>Transforming Pawn Assembly</h3>
             <p>
-              Mechanical fabrication and assembly combining 3D-printed components with hands-on
-              iterative prototyping.
+              Mechanical fabrication and assembly combining 3D-printed parts with iterative
+              hands-on prototyping.
             </p>
           </div>
         </article>
@@ -323,16 +378,15 @@
     <section id="goals">
       <h2>Career Goals</h2>
       <p>
-        I aim to bridge hardware design, embedded systems, and applied physics—developing reliable
-        electronic hardware, instrumentation, and human-facing engineering interfaces from concept
-        through physical test.
+        I aim to build hardware and embedded systems across circuit design, sensing, and applied
+        physics, taking ideas from schematic and physical prototyping through reliable testing.
       </p>
     </section>
 
     <section id="resume-contact">
       <h2>Resume &amp; Contact</h2>
       <p>
-        Download my resume below or reach out via email at
+        Download my resume below or email me at
         <a href="mailto:abehera35@gatech.edu">abehera35@gatech.edu</a>.
       </p>
       <div class="btn-row">
